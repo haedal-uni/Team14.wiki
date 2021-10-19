@@ -26,7 +26,6 @@
 ![AC_ 20211001-093226  size changed (3)](https://user-images.githubusercontent.com/90593162/135551433-b81deac8-ff16-4628-a4a2-7575c61a6d83.gif)
 
 <br>
-<br>
 
 ## ❤️ 좋아요
 추천 장소 또는 리뷰 등록 목록에서 좋아요를 눌러 줄 수 있습니다.   
