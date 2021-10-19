@@ -49,12 +49,11 @@
 <img src = https://user-images.githubusercontent.com/90593162/137828859-57f80f61-c98f-4246-80ac-e71bb8b1d2d9.gif width="70%">
 
 #### 비밀번호 규칙
+   
 - 비밀번호 양식과 다른 비밀번호를 입력했을 경우
-
 <img src = https://user-images.githubusercontent.com/90593162/137829487-02139121-74c7-4439-81f9-bd5aa2608687.gif width="70%">
 
 - 비밀번호 확인 입력창에 다른 비밀번호를 입력했을 경우
-
 <img src = https://user-images.githubusercontent.com/90593162/137829915-d1a2ab1c-0e13-433f-8d39-672b0f66d002.gif width="70%">
 
 
@@ -77,19 +76,22 @@
 ### 검색 장소에 등록/삭제
 
 - 등록
-장소 검색으로 나온 위치에 여러 사진을 업로드 할 수 있습니다.
+     
+  장소 검색으로 나온 위치에 여러 사진을 업로드 할 수 있습니다.
 <img src =https://user-images.githubusercontent.com/90807141/137835069-002a0765-f5c4-4169-97cb-419c87dfeacb.gif width="70%">
 <br>
 <br>
 
 - 이미지 보기
-업로드 된 이미지를 클릭하면 큰 사이즈로 볼 수 있습니다.
+     
+  업로드 된 이미지를 클릭하면 큰 사이즈로 볼 수 있습니다.
 <img src = https://user-images.githubusercontent.com/90807141/137837083-5cb0fa70-9696-4efe-9e7b-f0535569abb6.gif width="70%">
 <br>
 <br>
 
 - 삭제
-업로드된 이미지의 삭제 버튼을 누르면 삭제 됩니다. 
+     
+  업로드된 이미지의 삭제 버튼을 누르면 삭제 됩니다. 
 <img src = https://user-images.githubusercontent.com/90807141/137835140-dfb94b44-a277-49e1-8e83-25e2f02e7b42.gif width="70%">
 <br>
 <br>
