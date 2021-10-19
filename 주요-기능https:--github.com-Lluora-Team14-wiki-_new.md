@@ -8,7 +8,7 @@
       
 <img src = https://user-images.githubusercontent.com/74857364/137833294-b84b22b7-975e-4f73-9a65-a35d794e7c4b.png width="50%">
 
-<img src = https://user-images.githubusercontent.com/74857364/137833146-97a1a8f6-af82-4932-8207-e4f01dc4c5a5.gif width="40%">      
+<img src = https://user-images.githubusercontent.com/74857364/137833146-97a1a8f6-af82-4932-8207-e4f01dc4c5a5.gif width="45%">      
 <br> 
 <br>
              
