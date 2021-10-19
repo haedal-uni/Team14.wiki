@@ -18,7 +18,7 @@
 검색을 하시면 검색 목록과 함께 지도에 위치와 정보가 나옵니다. 
 <br>
 
-<img src = https://user-images.githubusercontent.com/90807141/135556623-2351bf74-f440-4b6e-9d7b-603081653297.gif width="60%">
+<img src = https://user-images.githubusercontent.com/90807141/135556623-2351bf74-f440-4b6e-9d7b-603081653297.gif width="65%">
 
 ## 🖊️ 리뷰 작성
 원하시는 위치 또는 가게를 선택하시면 리뷰를 등록하실 수 있습니다.
@@ -32,7 +32,7 @@
 
 <br>
 
-<img src = https://user-images.githubusercontent.com/74857364/137834363-bbbc036d-f42b-4764-ab0b-137e60b6fece.gif width="60%">
+<img src = https://user-images.githubusercontent.com/74857364/137834363-bbbc036d-f42b-4764-ab0b-137e60b6fece.gif width="65%">
 <br>
 <br>
 
