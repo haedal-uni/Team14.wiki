@@ -77,16 +77,19 @@
 ### 검색 장소에 등록/삭제
 
 - 등록
+장소 검색으로 나온 위치에 여러 사진을 업로드 할 수 있습니다.
 <img src =https://user-images.githubusercontent.com/90807141/137835069-002a0765-f5c4-4169-97cb-419c87dfeacb.gif width="70%">
 <br>
 <br>
 
 - 이미지 보기
+업로드 된 이미지를 클릭하면 큰 사이즈로 볼 수 있습니다.
 <img src = https://user-images.githubusercontent.com/90807141/137837083-5cb0fa70-9696-4efe-9e7b-f0535569abb6.gif width="70%">
 <br>
 <br>
 
 - 삭제
+업로드된 이미지의 삭제 버튼을 누르면 삭제 됩니다. 
 <img src = https://user-images.githubusercontent.com/90807141/137835140-dfb94b44-a277-49e1-8e83-25e2f02e7b42.gif width="70%">
 <br>
 <br>
@@ -95,16 +98,22 @@
 ### 클릭 좌표에 등록/삭제
 
 - 등록 
+      
+  장소 검색으로 나온 위치에 여러 사진을 업로드 할 수 있습니다.
 <img src = https://user-images.githubusercontent.com/90807141/137835883-f0e6bb08-fa61-46ff-896a-b0afd112d098.gif width="70%">
 <br>
 <br>
 
 - 이미지 보기
+    
+  업로드 된 이미지를 클릭하면 큰 사이즈로 볼 수 있습니다.
 <img src = https://user-images.githubusercontent.com/90807141/137837109-8d6af29b-78b0-4576-9c62-307c0f07514d.gif width="70%">
 <br>
 <br>
 
 - 삭제 
+      
+  업로드된 이미지의 삭제 버튼을 누르면 삭제 됩니다. 
 <img src = https://user-images.githubusercontent.com/90807141/137836040-79e6f9f2-cb64-4f6b-ba04-1693833eea94.gif width="70%">
 <br>
 <br>
