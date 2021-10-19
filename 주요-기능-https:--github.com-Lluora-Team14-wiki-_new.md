@@ -62,25 +62,51 @@
 ### 로그인 
 #### 아이디/비밀번호 입력 오류
 <img src =https://user-images.githubusercontent.com/90593162/137831019-7d56acd2-2a91-496c-91a2-70a253464123.gif width="70%">
+
 #### 정상 로그인
 <img src =https://user-images.githubusercontent.com/90593162/137831235-451aea87-0397-45e5-97b7-3241f443bd99.gif width="70%">
+
 #### 로그아웃
 <img src =https://user-images.githubusercontent.com/90593162/137831415-9df47579-c0c6-4e1f-b2a4-8a62ba974af5.gif width="70%">
+
 ### 회원탈퇴
 <img src =https://user-images.githubusercontent.com/90593162/137831593-a4857d3c-b20b-4de4-9cd9-6d2f76218f7b.gif width="70%">
 
 
 ## 📷 사진 등록
 ### 검색 장소에 등록/삭제
+
 - 등록
-(영상)
+<img src =https://user-images.githubusercontent.com/90807141/137835069-002a0765-f5c4-4169-97cb-419c87dfeacb.gif width="70%">
+<br>
+<br>
+
+- 이미지 보기
+<img src = https://user-images.githubusercontent.com/90807141/137837083-5cb0fa70-9696-4efe-9e7b-f0535569abb6.gif width="70%">
+<br>
+<br>
+
 - 삭제
-(영상)
+<img src = https://user-images.githubusercontent.com/90807141/137835140-dfb94b44-a277-49e1-8e83-25e2f02e7b42.gif width="70%">
+<br>
+<br>
+<br>
 
 ### 클릭 좌표에 등록/삭제
+
 - 등록 
-(영상)
+<img src = https://user-images.githubusercontent.com/90807141/137835883-f0e6bb08-fa61-46ff-896a-b0afd112d098.gif width="70%">
+<br>
+<br>
+
+- 이미지 보기
+<img src = https://user-images.githubusercontent.com/90807141/137837109-8d6af29b-78b0-4576-9c62-307c0f07514d.gif width="70%">
+<br>
+<br>
+
 - 삭제 
-(영상)
+<img src = https://user-images.githubusercontent.com/90807141/137836040-79e6f9f2-cb64-4f6b-ba04-1693833eea94.gif width="70%">
+<br>
+<br>
 
 
